@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Kashmir Displaced District — Home</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Kashmir Displaced District (BJP KDD) — official information on welfare, townships, PM Package support, ancestral property and temple heritage." />
+  <style>
+    :root{
+      --saffron:#FF6600;
+      --light-saffron:#FF9933;
+      --green:#138808;
+      --bg:#ffffff;
+      --card:#ffffff;
+      --text:#1f2933;
+      --muted:#6b7280;
+      --max-width:1100px;
+      --radius:10px;
+      --shadow:0 6px 18px rgba(0,0,0,0.06);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Segoe UI, Roboto, Arial, sans-serif;background:var(--bg);color:var(--text)}
+    a{color:inherit;text-decoration:none}
+
+    header.site-header{
+      background:linear-gradient(90deg,var(--light-saffron),var(--saffron));
+      color:#fff;
+      padding:18px;
+      text-align:center;
+    }
+    .site-title{font-size:1.6rem;font-weight:700;margin:0}
+    .site-sub{margin:4px 0 0;font-size:0.95rem;opacity:0.95}
+
+    nav.site-nav{
+      background:var(--green);
+      display:flex;
+      justify-content:center;
+      gap:10px;
+      padding:10px 12px;
+      flex-wrap:wrap;
+    }
+    nav.site-nav a{
+      color:#fff;
+      padding:10px 14px;
+      border-radius:8px;
+      font-weight:700;
+      font-size:0.95rem;
+      text-transform:lowercase;
+    }
+    nav.site-nav a.active{background:#fff;color:var(--green)}
+
+    main.container{max-width:var(--max-width);margin:28px auto;padding:22px}
+    .panel{background:#fff;border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+    h2{color:var(--saffron);margin-top:0;font-size:1.25rem}
+    p{margin:0 0 12px 0;line-height:1.7}
+    .muted{color:var(--muted);font-size:0.95rem}
+
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:18px}
+    .card{background:#fff;padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+    .card h3{margin:0 0 8px;color:var(--saffron)}
+
+    .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+    .btn{background:var(--green);color:#fff;padding:10px 14px;border-radius:8px;font-weight:700;text-decoration:none}
+    .btn.secondary{background:var(--saffron)}
+
+    footer.site-footer{
+      margin-top:28px;
+      padding:16px;
+      text-align:center;
+      color:#fff;
+      background:linear-gradient(90deg,var(--green),#0b5c05);
+      border-radius:8px;
+      font-weight:600;
+    }
+
+    @media(max-width:980px){.grid{grid-template-columns:1fr}}
+    @media(max-width:640px){.site-title{font-size:1.2rem};main.container{padding:16px}}
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div style="display:flex;align-items:center;justify-content:center;gap:20px;max-width:1100px;margin:0 auto;">
+      <img src="logo.png" alt="Logo" style="height:130px;">
+      <div>
+        <h1 class="site-title">Kashmir Displaced District</h1>
+        <p class="site-sub">Official portal for district initiatives, welfare facilitation, and community coordination</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="site-nav">
+    <a href="home.html" class="active">home</a>
+    <a href="mission.html">mission</a>
+    <a href="contact.html">contact</a>
+    <a href="events.html">events</a>
+    <a href="leadership.html">leadership</a>
+    <a href="complain.html">complain</a>
+    <a href="initiatives.html">initiatives</a>
+  </nav>
+
+  <main class="container">
+    <section class="panel" id="welcome">
+      <h2>Welcome</h2>
+      <p>
+        The Kashmir Displaced District (BJP KDD) is committed to providing structured, transparent support to displaced families and to coordinating
+        community-led initiatives that preserve heritage, improve township services, and expedite relief and rehabilitation measures. This portal
+        provides authoritative information on district programs, scheduled events, volunteer opportunities, and official points of contact.
+      </p>
+      <p class="muted">
+        The content published here is intended for informational and administrative use. For assistance with specific cases, residents should contact
+        their local booth or mandal office bearer so that issues may be registered and tracked through established channels.
+      </p>
+    </section>
+
+    <div class="grid">
+      <div class="panel">
+        <h2>Primary focus areas</h2>
+        <div class="card"><h3>Welfare and Entitlements</h3><p class="muted">Assistance with scheme eligibility, documentation, submission support, and follow-up to ensure timely delivery of entitled benefits.</p></div>
+        <div class="card"><h3>Township Services</h3><p class="muted">Coordination of maintenance, sanitation, water supply, lighting, and periodic health camps through booth-led volunteer teams.</p></div>
+        <div class="card"><h3>Ancestral Property and Heritage</h3><p class="muted">Documentation drives, legal guidance, and volunteer-supported upkeep of temples and heritage sites to preserve community assets.</p></div>
+        <div class="actions">
+          <a class="btn" href="initiatives.html">View initiatives</a>
+          <a class="btn secondary" href="events.html">View events</a>
+        </div>
+      </div>
+
+      <aside class="panel" id="contact">
+        <h2>Official contacts</h2>
+        <p><strong>District President:</strong> Rajeev Pandita</p>
+        <p class="muted"><strong>Phone:</strong> +91 97974 25970</p>
+        <p class="muted"><strong>Email:</strong> rajeevmpandita@gmail.com</p>
+        <div style="margin-top:12px">
+          <h3 style="color:var(--saffron);margin:0 0 8px 0">How to get help</h3>
+          <p class="muted">For case-specific assistance, visit your local booth or mandal office bearer. Booth volunteers will assist with registration and follow-up.</p>
+        </div>
+      </aside>
+    </div>
+
+    <section class="panel" id="mann" style="margin-top:18px">
+      <h2>Mann Ki Baat — Local listening sessions</h2>
+      <p>
+        The district observes Mann Ki Baat locally as a structured monthly forum to align national themes with local priorities. Sessions are convened
+        on the 4th Sunday of each month and are organized by booth coordinators. Each session includes brief local updates, communal listening to the
+        broadcast or a curated excerpt, a focused resident Q&A, and an action plan assigning named volunteers to specific tasks with short timelines.
+      </p>
+      <p class="muted">
+        Residents who wish to raise issues should prepare a concise factual summary and register the topic with their booth in advance where possible.
+        For those unable to register online, booth volunteers will accept in-person submissions and ensure inclusion in the agenda.
+      </p>
+    </section>
+
+    <section class="panel" id="transparency" style="margin-top:18px">
+      <h2>Transparency and follow-up</h2>
+      <p>
+        The district maintains a practice of recording agreed actions and responsible persons at each session. Short monthly summaries of actions and
+        progress are published through booth channels to enable residents to monitor follow-up. This approach is intended to ensure accountability
+        and to convert discussion into measurable improvements in township services and welfare delivery.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Kashmir Displaced District — Pt. Prem Nath Dogra Bhawan, Jammu
+  </footer>
+
+</body>
+</html>
